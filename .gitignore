@@ -1,0 +1,12 @@
+.build/
+build/
+build-*/
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+.DS_Store
+
+# Private working test log, kept locally and excluded from the public repository.
+# The public testing guide is docs/testing.md.
+/TESTING.md
